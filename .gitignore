@@ -1,0 +1,36 @@
+# ==============================
+# Python & Virtual Environments
+# ==============================
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+
+# ==============================
+# Project Specific (Data & Models)
+# ==============================
+# Ignore raw and processed images (Privacy & File Size)
+dataset/
+dataset_cleaned/
+
+# Ignore saved model files (Often too large for standard GitHub)
+# If your model is under 50MB, you can comment these out to upload it!
+models/*.keras
+models/*.h5
+models/*.tflite
+models/*.pb
+
+# ==============================
+# IDEs & OS System Files
+# ==============================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ==============================
+# Jupyter Notebooks (Optional)
+# ==============================
+.ipynb_checkpoints/
